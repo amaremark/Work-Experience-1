@@ -3,7 +3,7 @@ const sharp = require('sharp');
 const fs = require('fs');
 const path = require('path');
 
-const inputFolder = path.join(__dirname, 'public', 'images');
+const inputFolder = path.join(__dirname, '..', 'public', 'images');
 const outputFolder = path.join(inputFolder, 'optimized');
 
 const widths = [480, 900, 1400];
