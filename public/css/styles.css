@@ -825,3 +825,11 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+.form-honeypot {
+  position: absolute !important;
+  left: -10000px !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
