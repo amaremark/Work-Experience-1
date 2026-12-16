@@ -1,6 +1,13 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
 
+// Record when the contact page loads
+const loadedAtInput = document.getElementById('form-loaded-at');
+
+if (loadedAtInput) {
+  loadedAtInput.value = Date.now().toString();
+}
+
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
@@ -17,6 +24,7 @@ form.addEventListener('submit', async (event) => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data),
     });
+
     const result = await response.json();
 
     if (!result.ok) {
